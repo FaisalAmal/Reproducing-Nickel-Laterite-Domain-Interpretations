@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the accompanying manuscript and repository."
+type: software
+title: "Reproducing Historical Nickel Laterite Domain Interpretations from Drillhole Assays: Geochemical QA/QC Guardrails, Monotonic Sequence Decoding, and Uncertainty Triage"
+license: MIT
+authors:
+  - family-names: "Faisal"
+    orcid: "https://orcid.org/0009-0002-3958-3349"
+  - given-names: "Yudhistrian Rosaviansa"
+    family-names: "Putra P"
+  - given-names: "M. Renda"
+    family-names: "Wirana"
+keywords:
+  - nickel laterite
+  - geological domaining
+  - label noise
+  - weak supervision
+  - monotonic Viterbi decoding
+  - mineral resource estimation
+preferred-citation:
+  type: article
+  title: "Reproducing Historical Nickel Laterite Domain Interpretations from Drillhole Assays: Geochemical QA/QC Guardrails, Monotonic Sequence Decoding, and Uncertainty Triage"
+  journal: "Natural Resources Research"
+  year: 2026
+  authors:
+    - family-names: "Faisal"
+      orcid: "https://orcid.org/0009-0002-3958-3349"
+    - given-names: "Yudhistrian Rosaviansa"
+      family-names: "Putra P"
+    - given-names: "M. Renda"
+      family-names: "Wirana"

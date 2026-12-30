@@ -1,0 +1,29 @@
+# Generated datasets, trained model bundles, and experiment outputs
+data/
+outputs/
+models/
+*.csv
+*.joblib
+*.parquet
+*.npy
+*.npz
+
+# Local secrets & environment variables
+.env
+.env.*
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.mypy_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
